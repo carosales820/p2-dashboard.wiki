@@ -33,3 +33,6 @@ ___________________________
 * canvas ===> mail system
 * Account ===> True single sign on
 
+
+Colors Schemes:
+black, yellow and white, clean
